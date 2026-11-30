@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "started_at": "2026-11-30T02:56:34.290349+00:00",
+  "mode": "live",
+  "question_count": 5,
+  "evaluation_deadline_seconds_per_question": 300,
+  "attempts_per_question": 1,
+  "independent_question_sessions": true,
+  "isolated_temporary_index": true,
+  "settings": {
+    "embedding_provider": "SentenceTransformerEmbedding",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "llm_provider": "OllamaProvider",
+    "llm_model": "llama3.2:3b",
+    "crew_llm": "ollama/llama3.2:3b",
+    "agent_count": 2,
+    "process": "sequential",
+    "top_k": 3,
+    "chunk_size": 1000,
+    "chunk_overlap": 150,
+    "ingestion_defaults": [
+      1000,
+      150
+    ],
+    "distance_metric": "cosine",
+    "evidence_distance_threshold": 0.6,
+    "answer_provider_timeout_seconds": 120.0,
+    "system_prompt_sha256": "a6bb8764050a0404dd9e0ce1761a3423534d8ab208ff285ecb48fcfe0f2caa30",
+    "langfuse_adapter_enabled": true,
+    "langfuse_delivery_verified": false
+  },
+  "indexing": [
+    {
+      "source_filename": "manual-verification.txt",
+      "chunks": 1
+    },
+    {
+      "source_filename": "mlflow_sample.txt",
+      "chunks": 2
+    },
+    {
+      "source_filename": "retrieval_sample.txt",
+      "chunks": 1
+    }
+  ],
+  "input_sha256": {
+    "app/__init__.py": "cec2f66c45e1f2b3cd9e23f2b36ab02594da5a77f3268d93ab033cc777406c45",
+    "app/config.py": "20d2bd28cf256d15fea5f191c8a1219c14f9a78424006e743fff71fa9d15be4a",
+    "app/crew.py": "162b9a561bcb92ed3c0aeada54468105695eb6470f14ed5929209c6ead2219de",
+    "app/embeddings.py": "02eca4123c017ad0cbe16db4fe50683a86335e24cc77732b3e14717e22d72681",
+    "app/ingestion.py": "7ee2132b49279d57362608b8cace96e85942a60fe7ee4c2359fd4f06dbe59e10",
+    "app/llm.py": "863fb969f6ebf2d668ba3cc25206d25a23652af4d57c42ce6b492e67e8c85676",
+    "app/observability.py": "c650a0929b72dace7ab87f0fe1f6fa78dcca4c4311e8b970700ba907a9a9304b",
+    "app/retrieval.py": "030aa9b7806076935bc5eae9a3f99268b00c568a4a645e847336de44153b73a7",
+    "app/ui.py": "3f88cbd1a8918b3819582a087d1fc6877e331058434352d0ac0c011d41dcc11f",
+    "data/sample-knowledge/manual-verification.txt": "3f7ad3d55a5e5b215092da488a96ac9cd71712351c368f43b3cc03fe7325adce",
+    "data/sample-knowledge/mlflow_sample.txt": "bd7838517c12c8dfa6fdba412323ad7404a4a01f37b466ccf49ecd7d313ed83f",
+    "data/sample-knowledge/retrieval_sample.txt": "96226a9c51bebac08c07316bfbcf46317fc1f79d5cba464f01810f6f1cd922ce",
+    "evaluation/questions.jsonl": "0d4b023e99a1e2045a2f7940091d66117c0006eb65f047086bd121ac1fce0a31",
+    "evaluation/expected_answers.jsonl": "e031afd61928aeb2a94ff8124fa9e322b54302483089d871f577ca00f3ec4f35",
+    "evaluation/run.py": "6dfa948e0ec13504fddb487c5a55300c3c3889d6265ece4ee08daf17997f3817"
+  },
+  "python_version": "3.13.13",
+  "packages": {
+    "crewai": "1.15.45",
+    "chromadb": "1.5.9",
+    "sentence-transformers": "5.7.0",
+    "langfuse": "5.2.0",
+    "pypdf": "6.21.4"
+  },
+  "stored_chunk_count": 4,
+  "setup_seconds": 7.811844,
+  "embedding_dimension": 384,
+  "embedding_revision": null,
+  "ollama_model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+  "finished_at": "2026-11-30T02:58:38.276248+00:00",
+  "inputs_unchanged": true
+}

@@ -1,0 +1,54 @@
+{
+  "id": "q4",
+  "question": "In what year was MLflow first released?",
+  "type": "unanswerable",
+  "outcome": "error",
+  "error_code": "required_tools_not_executed",
+  "answer": null,
+  "citations": [],
+  "retrieved_chunks": [
+    {
+      "text": "This is a public sample document for manually verifying the document ingestion layer.\n\nThe document contains enough text to demonstrate ordered chunk creation, source filename metadata, document type metadata, document IDs, chunk IDs, and chunk indexes.\n\nChunking preserves the text within the uploaded source and never combines content from a different document.\n\nThe inspection script prints the extracted text length and every generated chunk for easy review.",
+      "metadata": {
+        "chunk_index": 0,
+        "page_number": 1,
+        "document_id": "3f7ad3d55a5e5b215092da488a96ac9cd71712351c368f43b3cc03fe7325adce",
+        "chunk_id": "55afe5d9ded7c94e0ec9",
+        "document_type": "txt",
+        "source_filename": "manual-verification.txt"
+      },
+      "distance": 0.9299750924110413
+    },
+    {
+      "text": "MLflow is an open-source platform for managing machine learning workflows. It helps teams track experiments, package and reproduce models, register model versions, and deploy models to different environments.\n\nMLflow Tracking records parameters, metrics, artifacts, and source metadata for a run. A run represents a single execution of model training or another machine-learning task. Runs can be organized into experiments so related work can be compared.\n\nMLflow Projects provides a convention for packaging data science code in a reusable and reproducible format. A project can include an environment specification and entry points that define how to run the code.\n\nMLflow Models defines a standard format for packaging machine-learning models so that they can be used by different downstream tools. A model can define one or more flavors, which describe how the model is packaged for specific frameworks or serving systems.\n\nThe MLflow Model Registry provides a centralized location to manage mod",
+      "metadata": {
+        "source_filename": "mlflow_sample.txt",
+        "document_id": "bd7838517c12c8dfa6fdba412323ad7404a4a01f37b466ccf49ecd7d313ed83f",
+        "page_number": 1,
+        "chunk_index": 0,
+        "document_type": "txt",
+        "chunk_id": "c88ac7d9a974994abb95"
+      },
+      "distance": 1.078641653060913
+    },
+    {
+      "text": "escribe how the model is packaged for specific frameworks or serving systems.\n\nThe MLflow Model Registry provides a centralized location to manage model versions and lifecycle stages. It supports workflows such as staging, approving, archiving, and deploying registered models.\n\nA typical MLflow workflow begins with setting or creating an experiment, starting a run, logging parameters and metrics, saving artifacts, and ending the run. Recording consistent metadata makes it easier to compare runs and reproduce successful training processes.",
+      "metadata": {
+        "page_number": 1,
+        "source_filename": "mlflow_sample.txt",
+        "document_type": "txt",
+        "chunk_index": 1,
+        "document_id": "bd7838517c12c8dfa6fdba412323ad7404a4a01f37b466ccf49ecd7d313ed83f",
+        "chunk_id": "1809bca3887edc2a60d0"
+      },
+      "distance": 1.0863772630691528
+    }
+  ],
+  "latency_seconds": 8.722449,
+  "retriever_executed": true,
+  "answer_verifier_executed": false,
+  "request_id": "33bb63fb-9fbe-4782-b2b3-812210eda626",
+  "trace_id": "1281fb099f9593fc7fd34cfa1a69dbd2",
+  "token_usage": null,
+  "langfuse_delivery_verified": false
+}

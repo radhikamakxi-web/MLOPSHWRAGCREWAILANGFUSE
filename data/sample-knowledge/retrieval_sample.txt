@@ -1,0 +1,7 @@
+MLflow is an open-source platform used to track machine learning experiments.
+
+MLflow Tracking records parameters, metrics, source information, and artifacts for each run. Runs can be organized into experiments, and the recorded values make it possible to compare training attempts.
+
+To start an MLflow Tracking run, create or select an experiment, call the start-run operation, log parameters and metrics, save artifacts, and end the run.
+
+The MLflow Model Registry provides a central place to manage model versions and lifecycle stages. Teams can stage, approve, archive, and deploy registered models.

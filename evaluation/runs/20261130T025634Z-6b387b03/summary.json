@@ -1,0 +1,47 @@
+{
+  "total_questions": 5,
+  "outcomes": {
+    "answered": 0,
+    "abstained": 0,
+    "error": 5,
+    "timeout": 0,
+    "blocked": 0
+  },
+  "structural_metrics": {
+    "expected_source_recall": {
+      "mean": 1.0,
+      "measured_questions": 2
+    },
+    "expected_source_hit": {
+      "mean": 1.0,
+      "measured_questions": 2
+    },
+    "exact_evidence_quote_coverage": {
+      "mean": 1.0,
+      "measured_questions": 2
+    },
+    "citation_metadata_precision": {
+      "mean": null,
+      "measured_questions": 0
+    },
+    "expected_source_citation_recall": {
+      "mean": null,
+      "measured_questions": 0
+    },
+    "response_behavior_matches_category": {
+      "mean": 0.0,
+      "measured_questions": 5
+    }
+  },
+  "not_measured": [
+    "semantic_correctness",
+    "faithfulness",
+    "answer_relevance",
+    "claim_level_citation_completeness",
+    "human_or_judge_scores",
+    "total_tokens",
+    "cost",
+    "Langfuse_export_delivery"
+  ],
+  "warning": "Source presence and citation membership do not prove answer correctness. Null is unavailable, not zero. Failures are not abstentions."
+}

@@ -1,0 +1,7 @@
+This is a public sample document for manually verifying the document ingestion layer.
+
+The document contains enough text to demonstrate ordered chunk creation, source filename metadata, document type metadata, document IDs, chunk IDs, and chunk indexes.
+
+Chunking preserves the text within the uploaded source and never combines content from a different document.
+
+The inspection script prints the extracted text length and every generated chunk for easy review.

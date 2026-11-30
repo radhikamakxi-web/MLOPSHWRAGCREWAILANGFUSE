@@ -1,0 +1,17 @@
+{
+  "id": "q5",
+  "question": "How does MLflow Projects support reproducible code execution, and how does the sample document-ingestion process preserve document boundaries during chunking?",
+  "type": "multi_context",
+  "outcome": "error",
+  "error_code": "required_tools_not_executed",
+  "answer": null,
+  "citations": [],
+  "retrieved_chunks": [],
+  "latency_seconds": 24.03882,
+  "retriever_executed": false,
+  "answer_verifier_executed": false,
+  "request_id": "3e352117-4c91-4dd6-927b-eb170d8daaac",
+  "trace_id": "8adfa5175c93bf3b5507632b3ee07706",
+  "token_usage": null,
+  "langfuse_delivery_verified": false
+}

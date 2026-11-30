@@ -1,0 +1,5 @@
+{"id":"q1","question":"According to mlflow_sample.txt, what does MLflow Tracking record for a run?","type":"answerable"}
+{"id":"q2","question":"What does an MLflow run represent, and how can related runs be organized for comparison?","type":"answerable"}
+{"id":"q3","question":"What is the purpose of MLflow Models, and what do model flavors describe?","type":"answerable"}
+{"id":"q4","question":"In what year was MLflow first released?","type":"unanswerable"}
+{"id":"q5","question":"How does MLflow Projects support reproducible code execution, and how does the sample document-ingestion process preserve document boundaries during chunking?","type":"multi_context"}

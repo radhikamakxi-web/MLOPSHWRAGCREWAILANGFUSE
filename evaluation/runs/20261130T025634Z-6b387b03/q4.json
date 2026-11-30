@@ -1,0 +1,17 @@
+{
+  "id": "q4",
+  "question": "In what year was MLflow first released?",
+  "type": "unanswerable",
+  "outcome": "error",
+  "error_code": "required_tools_not_executed",
+  "answer": null,
+  "citations": [],
+  "retrieved_chunks": [],
+  "latency_seconds": 6.483233,
+  "retriever_executed": false,
+  "answer_verifier_executed": true,
+  "request_id": "f2fb37ef-c306-4208-b746-2d36fa43c354",
+  "trace_id": "b8e07189e32755868d80a795427043ee",
+  "token_usage": null,
+  "langfuse_delivery_verified": false
+}

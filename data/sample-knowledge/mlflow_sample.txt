@@ -1,0 +1,11 @@
+MLflow is an open-source platform for managing machine learning workflows. It helps teams track experiments, package and reproduce models, register model versions, and deploy models to different environments.
+
+MLflow Tracking records parameters, metrics, artifacts, and source metadata for a run. A run represents a single execution of model training or another machine-learning task. Runs can be organized into experiments so related work can be compared.
+
+MLflow Projects provides a convention for packaging data science code in a reusable and reproducible format. A project can include an environment specification and entry points that define how to run the code.
+
+MLflow Models defines a standard format for packaging machine-learning models so that they can be used by different downstream tools. A model can define one or more flavors, which describe how the model is packaged for specific frameworks or serving systems.
+
+The MLflow Model Registry provides a centralized location to manage model versions and lifecycle stages. It supports workflows such as staging, approving, archiving, and deploying registered models.
+
+A typical MLflow workflow begins with setting or creating an experiment, starting a run, logging parameters and metrics, saving artifacts, and ending the run. Recording consistent metadata makes it easier to compare runs and reproduce successful training processes.

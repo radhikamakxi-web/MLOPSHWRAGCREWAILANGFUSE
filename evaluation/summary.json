@@ -1,0 +1,56 @@
+{
+  "total_questions": 5,
+  "outcomes": {
+    "answered": 0,
+    "abstained": 1,
+    "error": 4,
+    "timeout": 0,
+    "blocked": 0
+  },
+  "structural_metrics": {
+    "expected_source_recall": {
+      "mean": 1.0,
+      "measured_questions": 2
+    },
+    "expected_source_hit": {
+      "mean": 1.0,
+      "measured_questions": 2
+    },
+    "exact_evidence_quote_coverage": {
+      "mean": 1.0,
+      "measured_questions": 2
+    },
+    "citation_metadata_precision": {
+      "mean": null,
+      "measured_questions": 0
+    },
+    "expected_source_citation_recall": {
+      "mean": 0.0,
+      "measured_questions": 1
+    },
+    "response_behavior_matches_category": {
+      "mean": 0.0,
+      "measured_questions": 5
+    }
+  },
+  "not_measured": [
+    "semantic_correctness",
+    "faithfulness",
+    "answer_relevance",
+    "claim_level_citation_completeness",
+    "human_or_judge_scores",
+    "total_tokens",
+    "cost",
+    "Langfuse_export_delivery"
+  ],
+  "warning": "Source presence and citation membership do not prove answer correctness. Null is unavailable, not zero. Failures are not abstentions.",
+  "source_run": "runs/20261130T033814Z-6681d27c",
+  "manifest_path": "runs/20261130T033814Z-6681d27c/manifest.json",
+  "results_sha256": "dec5b41432794ff8e053f8c49bd8c93f7a077f7f4bafc951828e8e6de4f8ee64",
+  "entrypoint_sha256": "34d3643daafe80b89e744389c7541ed1dff152d4c4cdd06931aefb26c4a6abef",
+  "field_notes": {
+    "abstained": "true for a returned abstention, false for a returned answer, null for errors/timeouts/blocked requests",
+    "retrieved_sources": "Distinct filenames from captured retrieval metadata; may be partial on failure",
+    "latency_seconds": "Existing workflow timer; null if unavailable. worker_wall_seconds is separate."
+  }
+}

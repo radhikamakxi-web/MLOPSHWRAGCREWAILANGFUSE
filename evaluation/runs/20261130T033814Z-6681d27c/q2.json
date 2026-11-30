@@ -1,0 +1,17 @@
+{
+  "id": "q2",
+  "question": "What does an MLflow run represent, and how can related runs be organized for comparison?",
+  "type": "answerable",
+  "outcome": "error",
+  "error_code": "required_tools_not_executed",
+  "answer": null,
+  "citations": [],
+  "retrieved_chunks": [],
+  "latency_seconds": 37.659699,
+  "retriever_executed": false,
+  "answer_verifier_executed": true,
+  "request_id": "7db1cfd6-7109-4276-9381-4e9bd45ef885",
+  "trace_id": "818b10a89e6e81f34e2667823467cfe9",
+  "token_usage": null,
+  "langfuse_delivery_verified": false
+}
